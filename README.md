@@ -64,15 +64,12 @@ Typical support fit for this repo:
 
 - **best payment note** — `CSAPPLabsAndNotes`
 - public issue privacy guardrail: do not paste private logs, credentials, QR codes, payment screenshots, internal URLs, or raw live integration output in public issues; use the intake replies first.
-- **preview first** — see the redacted sample audit before buying: [github-profile-checklist/docs/redacted-audit-sample.md](https://github.com/happysnaker/github-profile-checklist/blob/main/docs/redacted-audit-sample.md)
 
 ## Related repos
 
 If you want to keep going after CS:APP-style systems study, these repos are the closest follow-ons:
 
 - **[qq-ai-bot](https://github.com/happysnaker/qq-ai-bot)** — current flagship repo; a production-style self-hosted QQ ↔ AI bridge for OneBot 11 / NapCat / LLOneBot
-- **[backend-engineer-checklist](https://github.com/happysnaker/backend-engineer-checklist)** — backend fundamentals roadmap across systems, databases, networking, and delivery
-- **[system-design-checklist](https://github.com/happysnaker/system-design-checklist)** — design-review and interview-oriented systems tradeoffs
 - **[happydb](https://github.com/happysnaker/happydb)** — database internals learning project covering storage, indexing, transactions, recovery, and execution
 
 ## License
